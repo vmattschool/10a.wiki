@@ -26,7 +26,7 @@ Enter the folder in Git Bash with the command //cd//:
 
   - Open your the folder in your File browser. 
   - The cloned folder is located in C:\Users\[yourUserName]\10a
-  - Create a .txt file or a folder <color #ed1c24>**__with your name__**</color>. (Right Click - New - New Text Document (Jobbklikk, új, Új szöveges dokumentum)
+  - Create a .txt file or a folder **with your name**. (Right Click - New - New Text Document (Jobbklikk, új, Új szöveges dokumentum)
 
 Switch back to the Git Bash window, enter command 
 
