@@ -13,6 +13,7 @@ Run the following commands to define your email address and name for later git c
 
 
 Clone (basically download) the repository to your computer
+
 ``git clone https://github.com/vmattschool/10a.git``
 
 - Sign in with your Browser 
