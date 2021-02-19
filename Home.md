@@ -1,4 +1,4 @@
-====== Git Exercise 1 ======
+# GIT Exercise 1
 
 Download the git software from the website below:
 [[https://git-scm.com/download/win]]
