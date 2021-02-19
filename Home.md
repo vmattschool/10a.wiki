@@ -34,8 +34,10 @@ Switch back to the Git Bash window, enter command
 
 With this command, you added any new files to the repository. 
 
-The next command is: 
+The next command is:
+
 ``git commit -m 'SajátNeved mappa hozzáadása' ``
+
 With the git commit command, you "save" your changes to your local git repository. 
 But if you want to upload it, one more command is needed:
 
