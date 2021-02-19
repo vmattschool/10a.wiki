@@ -7,11 +7,10 @@ Install it!
 In your start menu, search for "Git Bash"
 Run the following commands to define your email address and name for later git commands.
 
-``
-git config --global user.email "iskolai.email.cimed@vajdasuli.hu"
+``git config --global user.email "iskolai.email.cimed@vajdasuli.hu" ``
 
-git config --global user.name "TesztElek"
-``
+``git config --global user.name "TesztElek"``
+
 
 Clone (basically download) the repository to your computer
 ``git clone https://github.com/vmattschool/10a.git``
